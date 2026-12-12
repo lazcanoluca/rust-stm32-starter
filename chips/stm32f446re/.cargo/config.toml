@@ -1,0 +1,5 @@
+[build]
+target = "thumbv7em-none-eabihf"
+
+[env]
+PROBE_RS_CHIP = { value = "STM32F446RE", force = true }

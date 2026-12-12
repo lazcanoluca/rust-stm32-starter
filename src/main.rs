@@ -4,7 +4,7 @@
 use defmt_rtt as _; // global logger
 use panic_probe as _;
 
-use stm32f4xx_hal as _;
+// use stm32f4xx_hal as _;
 
 #[cortex_m_rt::entry]
 fn main() -> ! {
